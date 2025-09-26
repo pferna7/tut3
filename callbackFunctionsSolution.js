@@ -56,7 +56,7 @@ let null_predicate = function (value)
          (be careful with the implicit coercion) 
     */
     
-    if (value == null) {  // value is undefined
+    if (value === null) {  // value is undefined
         return true;
     }
     else {  // value is not undefined
